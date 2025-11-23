@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChessMaster Academy | From Beginner to Grandmaster</title>
+    <meta name="description" content="Join ChessMaster Academy for professional chess coaching for kids and adults. Online and offline classes available.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0f172a', // Navy/Slate
+                            primary: '#1e293b',
+                            accent: '#d97706', // Amber/Gold
+                            light: '#f8fafc'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-brand-light antialiased">
+
+    <nav class="bg-brand-dark text-white fixed w-full z-50 shadow-lg transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.href='index.html'">
+                    <i class="fa-solid fa-chess-king text-brand-accent text-3xl"></i>
+                    <span class="font-serif text-xl font-bold tracking-wide">ChessMaster<span class="text-brand-accent">Academy</span></span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#vision" class="hover:text-brand-accent transition">Vision</a>
+                    <a href="#courses" class="hover:text-brand-accent transition">Courses</a>
+                    <a href="#coaches" class="hover:text-brand-accent transition">Coaches</a>
+                    <a href="contact.html" class="hover:text-brand-accent transition">Contact</a>
+                    <a id="whatsappLink" target="_blank" class="bg-brand-accent hover:bg-amber-600 text-white px-5 py-2 rounded-full font-semibold transition shadow-md flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp"></i> Book Free Trial
+                    </a>
+                    <script src="constants.js"></script>
+                    <script>
+                        document.getElementById("whatsappLink").href =
+                            `https://wa.me/${WHATSAPP_NUMBER}?text=I'm%20interested%20in%20a%20trial%20class`;
+                    </script>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-primary border-t border-slate-700">
+            <a href="#vision" class="block py-3 px-4 text-sm hover:bg-slate-700">Vision</a>
+            <a href="#courses" class="block py-3 px-4 text-sm hover:bg-slate-700">Courses</a>
+            <a href="#coaches" class="block py-3 px-4 text-sm hover:bg-slate-700">Coaches</a>
+            <a href="contact.html" class="block py-3 px-4 text-sm hover:bg-slate-700">Contact Us</a>
+        </div>
+    </nav>
+
+    
+    <section class="relative h-screen flex items-center justify-center text-center text-white">
+        <div class="absolute inset-0 bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" alt="Chess Board" class="w-full h-full object-cover opacity-40">
+        </div>
+        
+        <div class="relative z-10 max-w-4xl px-6">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6 leading-tight">
+                From Beginner to <span class="text-brand-accent">Grandmaster</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
+                Unlock your potential with professional chess coaching. Join a community where strategy meets creativity.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/919876543210" class="bg-brand-accent hover:bg-amber-600 text-white px-8 py-4 rounded-lg font-bold text-lg transition shadow-lg">
+                    Get a Free Trial
+                </a>
+                <a href="#courses" class="border-2 border-white hover:bg-white hover:text-brand-dark text-white px-8 py-4 rounded-lg font-bold text-lg transition">
+                    Explore Courses
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold text-brand-dark mb-6">More Than Just a Game</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        At ChessMaster Academy, we believe chess is a tool for life. Our vision is to cultivate critical thinking, patience, and sportsmanship in every student.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Whether you are looking to compete at the national level or simply want to improve concentration, our curriculum is designed to adapt to your goals.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-brand-accent"></i>
+                            <span>Structured FIDE-rated curriculum</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-brand-accent"></i>
+                            <span>Small batch sizes (Max 8 students)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check-circle text-brand-accent"></i>
+                            <span>Regular internal tournaments</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                     
+                    <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Chess Coaching" class="rounded-lg shadow-xl">
+                    <div class="absolute -bottom-6 -left-6 bg-brand-dark text-white p-6 rounded-lg shadow-lg hidden md:block">
+                        <p class="text-4xl font-bold text-brand-accent">500+</p>
+                        <p class="text-sm opacity-80">Students Trained</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-brand-dark">Our Training Levels</h2>
+                <p class="text-gray-600 mt-4">Structured paths for every age and skill level</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-green-500">
+                    <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-6 text-green-600 text-2xl">
+                        <i class="fa-solid fa-chess-pawn"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Beginner</h3>
+                    <p class="text-sm text-gray-500 mb-4">Age 5-10 • No prior experience</p>
+                    <p class="text-gray-600 mb-6 text-sm">Learn the rules, piece movements, basic checkmates, and board vision.</p>
+                    <a href="contact.html" class="text-green-600 font-bold hover:underline">Enquire Now →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-brand-accent transform md:-translate-y-4 relative">
+                    <div class="absolute top-0 right-0 bg-brand-accent text-white text-xs px-3 py-1 rounded-bl-lg font-bold">POPULAR</div>
+                    <div class="w-14 h-14 bg-amber-100 rounded-full flex items-center justify-center mb-6 text-brand-accent text-2xl">
+                        <i class="fa-solid fa-chess-knight"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Intermediate</h3>
+                    <p class="text-sm text-gray-500 mb-4">Rating &lt; 1200 • Tactics focus</p>
+                    <p class="text-gray-600 mb-6 text-sm">Mastering tactics (pins, forks), opening principles, and endgame basics.</p>
+                    <a href="contact.html" class="text-brand-accent font-bold hover:underline">Enquire Now →</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition border-t-4 border-red-500">
+                    <div class="w-14 h-14 bg-red-100 rounded-full flex items-center justify-center mb-6 text-red-600 text-2xl">
+                        <i class="fa-solid fa-chess-queen"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Advanced</h3>
+                    <p class="text-sm text-gray-500 mb-4">Rating 1400+ • Strategy focus</p>
+                    <p class="text-gray-600 mb-6 text-sm">Deep opening repertoire, positional play, complex calculation, and tournament prep.</p>
+                    <a href="contact.html" class="text-red-600 font-bold hover:underline">Enquire Now →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="coaches" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-brand-dark text-center mb-12">Meet Your Mentors</h2>
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="group">
+                    <div class="relative w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-slate-100 shadow-inner">
+                         
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Coach" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark">Arjun Mehta</h3>
+                    <p class="text-brand-accent text-sm font-semibold">International Master</p>
+                    <p class="text-gray-500 text-sm mt-2">10+ Years Experience</p>
+                </div>
+                <div class="group">
+                    <div class="relative w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-slate-100 shadow-inner">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Coach" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark">Sarah Jenkins</h3>
+                    <p class="text-brand-accent text-sm font-semibold">FIDE Trainer</p>
+                    <p class="text-gray-500 text-sm mt-2">Child Psychology Expert</p>
+                </div>
+                <div class="group">
+                    <div class="relative w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-slate-100 shadow-inner">
+                        <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Coach" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark">David Ross</h3>
+                    <p class="text-brand-accent text-sm font-semibold">Candidate Master</p>
+                    <p class="text-gray-500 text-sm mt-2">Tactics Specialist</p>
+                </div>
+                <div class="group">
+                    <div class="relative w-40 h-40 mx-auto mb-4 overflow-hidden rounded-full border-4 border-slate-100 shadow-inner">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Coach" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-dark">Priya Sharma</h3>
+                    <p class="text-brand-accent text-sm font-semibold">Senior Coach</p>
+                    <p class="text-gray-500 text-sm mt-2">Beginner Specialist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-chess-king text-brand-accent text-2xl"></i>
+                    <span class="font-serif text-xl font-bold">ChessMaster Academy</span>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed max-w-xs">
+                    Building the next generation of thinkers and grandmasters. Join us to master the royal game.
+                </p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="text-slate-400 hover:text-white"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-slate-400 hover:text-white"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-slate-400 hover:text-white"><i class="fa-brands fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-slate-400 text-sm">
+                    <li><a href="index.html" class="hover:text-brand-accent">Home</a></li>
+                    <li><a href="#vision" class="hover:text-brand-accent">About Us</a></li>
+                    <li><a href="#courses" class="hover:text-brand-accent">Courses</a></li>
+                    <li><a href="contact.html" class="hover:text-brand-accent">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-4">Contact</h4>
+                <ul class="space-y-2 text-slate-400 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-accent"></i>
+                        <span>123, Chess Avenue, Bandra West, Mumbai, India</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-brand-accent"></i>
+                        <a href="https://wa.me/919876543210" class="hover:text-white">+91 98765 43210</a>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-accent"></i>
+                        <a href="mailto:info@chessmaster.in" class="hover:text-white">info@chessmaster.in</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 pt-8 text-center text-slate-500 text-sm">
+            &copy; 2023 ChessMaster Academy. All rights reserved.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919876543210?text=Hello,%20I%20need%20more%20info" target="_blank" 
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 z-50 flex items-center justify-center w-16 h-16"
+       aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

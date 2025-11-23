@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ChessMaster Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { dark: '#0f172a', primary: '#1e293b', accent: '#d97706', light: '#f8fafc' }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Merriweather', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-brand-light antialiased flex flex-col min-h-screen">
+
+    <nav class="bg-brand-dark text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.location.href='index.html'">
+                    <i class="fa-solid fa-chess-king text-brand-accent text-3xl"></i>
+                    <span class="font-serif text-xl font-bold tracking-wide">ChessMaster<span class="text-brand-accent">Academy</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover:text-brand-accent transition">Home</a>
+                    <a href="index.html#courses" class="hover:text-brand-accent transition">Courses</a>
+                </div>
+                <div class="md:hidden">
+                     <a href="index.html" class="text-sm text-gray-300">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <div class="bg-brand-primary py-16 text-center text-white">
+            <h1 class="text-4xl font-serif font-bold mb-4">Get in Touch</h1>
+            <p class="text-slate-300 max-w-xl mx-auto">Have questions about our courses or tournaments? Reach out via WhatsApp or fill the form below.</p>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 -mt-10 mb-20">
+            <div class="bg-white rounded-xl shadow-xl overflow-hidden grid md:grid-cols-2">
+                
+                <div class="bg-brand-dark p-10 text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-brand-accent">Contact Information</h3>
+                        <ul class="space-y-6">
+                            <li class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-brands fa-whatsapp text-xl text-green-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 uppercase tracking-wider">WhatsApp / Phone</p>
+                                    <p class="text-lg font-semibold">+91 98765 43210</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-regular fa-envelope text-xl text-brand-accent"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 uppercase tracking-wider">Email</p>
+                                    <p class="text-lg font-semibold">hello@chessmaster.in</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-location-dot text-xl text-brand-accent"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 uppercase tracking-wider">Location</p>
+                                    <p class="text-lg font-semibold">Bandra West, Mumbai (Offline)<br>+ Zoom (Global)</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mt-10 h-48 bg-slate-700 rounded-lg overflow-hidden relative group">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30153.788252261566!2d72.81974396827346!3d19.05955962084732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8e123f8d27b%3A0x437996b49a236a78!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1683638290123!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="p-10">
+                    <form class="space-y-6" onsubmit="event.preventDefault(); alert('Thanks for contacting us! Since this is a demo, no data was sent. Please use the WhatsApp button.');">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition" placeholder="John Doe" required>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition" placeholder="+91..." required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Course Interest</label>
+                                <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition">
+                                    <option>Beginner</option>
+                                    <option>Intermediate</option>
+                                    <option>Advanced</option>
+                                    <option>Not sure</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-transparent outline-none transition" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-accent hover:bg-amber-600 text-white font-bold py-3 rounded-lg transition shadow-lg">
+                            Send Message
+                        </button>
+                        
+                        <div class="relative flex py-2 items-center">
+                            <div class="flex-grow border-t border-gray-300"></div>
+                            <span class="flex-shrink-0 mx-4 text-gray-400 text-sm">OR</span>
+                            <div class="flex-grow border-t border-gray-300"></div>
+                        </div>
+
+                        <a id="whatsappLink" target="_blank" class="w-full flex justify-center items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold py-3 rounded-lg transition shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Chat on WhatsApp
+                        </a>
+                        <script src="constants.js"></script>
+                        <script>
+                            document.getElementById("whatsappLink").href =
+                                `https://wa.me/${WHATSAPP_NUMBER}?text=Hello,%20I%20need%20more%20info`;
+                        </script>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-brand-dark text-slate-500 py-6 text-center text-sm">
+        &copy; 2023 ChessMaster Academy.
+    </footer>
+
+    <a id="whatsappLinkFloating" target="_blank" 
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 z-50 flex items-center justify-center w-16 h-16"
+       aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+    <script src="constants.js"></script>
+    <script>
+        document.getElementById("whatsappLinkFloating").href =
+            `https://wa.me/${WHATSAPP_NUMBER}?text=Hello,%20Vijay%20Gandu%20Please%20give%20Bharti's%20info`;
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
